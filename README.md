@@ -2,6 +2,9 @@
 
 > **একদম সহজ কথায়:** শুধু কম্পিউটারে বসে থাকা `AI` নয়—এখানে আমরা শিখব কীভাবে একটি ক্যামেরা দিয়ে রোবট বা ড্রোন মানুষ, গাছপালা বা রাস্তা চিনতে পারে (`Computer Vision`) এবং ইন্টারনেট ছাড়াই ছোট চিপের ভেতরে (`Edge AI`) বুদ্ধিমানের মতো সিদ্ধান্ত নিতে পারে।
 
+## প্রকাশিত অধ্যায়সমূহ
+1. [Lesson 01: রোবট ও ড্রোন চোখে দেখে কীভাবে? (Computer Vision ও Edge AI)](./01-computer-vision-basics/lesson-01-how-robots-and-drones-see.md) | [Audio / Read-Aloud Script](./01-computer-vision-basics/lesson-01-audio-script.txt)
+
 ## এখানে ধাপে ধাপে যা শিখবে
 * `01-computer-vision-basics/` — ক্যামেরার ছবিকে কম্পিউটার সংখ্যা হিসেবে কীভাবে দেখে
 * `02-object-detection/` — ছবি বা ভিডিওতে মানুষ, গাড়ি বা রোগাক্রান্ত ফসল চেনা

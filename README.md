@@ -1,8 +1,9 @@
-# Part 16: Applied AI, Computer Vision & Edge AI (Zero to Mastery)
+# Part 16: Applied AI, Vision & Edge (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection` এবং `Edge AI` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা এবং `Edge AI / TinyML` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
-- **Lesson 01:** [রোবট ও ড্রোন কীভাবে দেখে? — পিক্সেল ও Computer Vision-এর সহজ গল্প](01-computer-vision-basics/lesson-01-how-robots-and-drones-see.md) | [অডিও স্ক্রিপ্ট](01-computer-vision-basics/lesson-01-audio-script.txt)
-- **Lesson 02:** [Object Detection — ক্যামেরা দিয়ে ফসলের রোগ ও বস্তু চেনা](02-object-detection/lesson-02-detecting-crop-disease-and-objects.md) | [অডিও স্ক্রিপ্ট](02-object-detection/lesson-02-audio-script.txt)
+- **Lesson 01:** [রোবট ও ড্রোন কীভাবে দেখে (Computer Vision)](01-computer-vision-basics/lesson-01-how-robots-and-drones-see.md) | [অডিও স্ক্রিপ্ট](01-computer-vision-basics/lesson-01-audio-script.txt)
+- **Lesson 02:** [Object Detection ও ফসলের রোগ চেনা](02-object-detection/lesson-02-detecting-crop-disease-and-objects.md) | [অডিও স্ক্রিপ্ট](02-object-detection/lesson-02-audio-script.txt)
+- **Lesson 03:** [Edge AI ও TinyML — ইন্টারনেট ছাড়াই ছোট্ট ESP চিপে AI চালানোর জাদু](03-edge-ai-and-tinyml/lesson-03-edge-ai-tinyml-running-ai-on-esp-without-internet.md) | [অডিও স্ক্রিপ্ট](03-edge-ai-and-tinyml/lesson-03-audio-script.txt)

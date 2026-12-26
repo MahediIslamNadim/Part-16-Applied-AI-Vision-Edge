@@ -1,6 +1,6 @@
 # Part 16: Applied AI, Vision & Edge (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, এবং `ESP-CAM & Sensor Fusion` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, এবং `Custom Dataset & Edge Impulse` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [Edge AI ও TinyML — ইন্টারনেট ছাড়াই ছোট্ট ESP চিপে AI চালানোর জাদু](03-edge-ai-and-tinyml/lesson-03-edge-ai-tinyml-running-ai-on-esp-without-internet.md) | [অডিও স্ক্রিপ্ট](03-edge-ai-and-tinyml/lesson-03-audio-script.txt)
 - **Lesson 04:** [Wake-Word ও Anomaly Detection — ESP কীভাবে শব্দ ও কম্পন বুঝে আগাম বিপদ জানায়?](04-audio-and-sensor-ai/lesson-04-voice-wake-word-and-anomaly-detection-on-esp.md) | [অডিও স্ক্রিপ্ট](04-audio-and-sensor-ai/lesson-04-audio-script.txt)
 - **Lesson 05:** [ESP-CAM, Color Tracking ও Sensor Fusion](05-camera-and-sensor-fusion/lesson-05-esp-cam-opencv-color-tracking-and-sensor-fusion.md) | [অডিও স্ক্রিপ্ট](05-camera-and-sensor-fusion/lesson-05-audio-script.txt)
+- **Lesson 06:** [নিজস্ব Dataset তৈরি, Data Augmentation ও Edge Impulse](06-data-collection-and-edge-deployment/lesson-06-building-your-own-dataset-augmentation-and-edge-impulse.md) | [অডিও স্ক্রিপ্ট](06-data-collection-and-edge-deployment/lesson-06-audio-script.txt)

@@ -1,6 +1,6 @@
 # Part 16: Applied AI, Vision & Edge (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, `Custom Dataset & Edge Impulse`, এবং `Real-Time Vision, YOLO & Pose Estimation` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, `Custom Dataset & Edge Impulse`, `Real-Time Vision, YOLO & Pose Estimation`, এবং `Stereo Depth, Thermal Vision, Optical Flow & Edge AI Safety` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [ESP-CAM, Color Tracking ও Sensor Fusion](05-camera-and-sensor-fusion/lesson-05-esp-cam-opencv-color-tracking-and-sensor-fusion.md) | [অডিও স্ক্রিপ্ট](05-camera-and-sensor-fusion/lesson-05-audio-script.txt)
 - **Lesson 06:** [নিজস্ব Dataset তৈরি, Data Augmentation ও Edge Impulse](06-data-collection-and-edge-deployment/lesson-06-building-your-own-dataset-augmentation-and-edge-impulse.md) | [অডিও স্ক্রিপ্ট](06-data-collection-and-edge-deployment/lesson-06-audio-script.txt)
 - **Lesson 07:** [Real-Time Vision, YOLO, Pose Estimation ও Edge Deployment Optimization](07-realtime-vision-and-edge-deployment/lesson-07-yolo-pose-estimation-and-realtime-edge-vision-pipelines.md) | [অডিও স্ক্রিপ্ট](07-realtime-vision-and-edge-deployment/lesson-07-audio-script.txt)
+- **Lesson 08:** [Stereo Depth, Thermal Vision, Optical Flow ও Edge AI Safety](08-depth-thermal-and-optical-flow/lesson-08-stereo-depth-thermal-vision-optical-flow-and-edge-safety.md) | [অডিও স্ক্রিপ্ট](08-depth-thermal-and-optical-flow/lesson-08-audio-script.txt)

@@ -1,6 +1,6 @@
 # Part 16: Applied AI, Vision & Edge (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, `Custom Dataset & Edge Impulse`, `Real-Time Vision, YOLO & Pose Estimation`, `Stereo Depth, Thermal Vision, Optical Flow & Edge AI Safety`, `Image Segmentation, OCR, ONNX & Edge NPU Acceleration`, এবং `Visual SLAM, Federated Learning & Field-Ready Solar ESP-AI Deployment` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, `Custom Dataset & Edge Impulse`, `Real-Time Vision, YOLO & Pose Estimation`, `Stereo Depth, Thermal Vision, Optical Flow & Edge AI Safety`, `Image Segmentation, OCR, ONNX & Edge NPU Acceleration`, `Visual SLAM, Federated Learning & Field-Ready Solar ESP-AI Deployment`, এবং `Edge VLM, Vision-Language-Action (VLA) & Neural Audio` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [Stereo Depth, Thermal Vision, Optical Flow ও Edge AI Safety](08-depth-thermal-and-optical-flow/lesson-08-stereo-depth-thermal-vision-optical-flow-and-edge-safety.md) | [অডিও স্ক্রিপ্ট](08-depth-thermal-and-optical-flow/lesson-08-audio-script.txt)
 - **Lesson 09:** [Image Segmentation, OCR, ONNX ও Edge NPU Acceleration](09-ocr-segmentation-and-npu-acceleration/lesson-09-image-segmentation-ocr-onnx-and-edge-npu-acceleration.md) | [অডিও স্ক্রিপ্ট](09-ocr-segmentation-and-npu-acceleration/lesson-09-audio-script.txt)
 - **Lesson 10:** [Visual SLAM, Federated Learning ও Field-Ready Solar ESP-AI Deployment — মাঠে-ঘাটে ২৪/৭ নির্ভরযোগ্য Edge AI সিস্টেম চালানোর বিজ্ঞান](10-field-deployment-vslam-and-federated-edge/lesson-10-visual-slam-federated-learning-and-field-ready-esp-edge-ai.md) | [অডিও স্ক্রিপ্ট](10-field-deployment-vslam-and-federated-edge/lesson-10-audio-script.txt)
+- **Lesson 11:** [Edge VLM, Vision-Language-Action (VLA) ও Neural Audio — রোবট ও ESP ডিভাইস কীভাবে দেখে, শুনে ও বুঝে নিজেই কাজ করে?](11-multimodal-edge-ai-vla-and-neural-audio/lesson-11-vla-models-edge-vlm-neural-audio-and-low-power-esp-ai.md) | [অডিও স্ক্রিপ্ট](11-multimodal-edge-ai-vla-and-neural-audio/lesson-11-audio-script.txt)

@@ -1,6 +1,6 @@
 # Part 16: Applied AI, Vision & Edge (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, `Custom Dataset & Edge Impulse`, `Real-Time Vision, YOLO & Pose Estimation`, `Stereo Depth, Thermal Vision, Optical Flow & Edge AI Safety`, এবং `Image Segmentation, OCR, ONNX & Edge NPU Acceleration` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Computer Vision`, `Object Detection`, ফসলের রোগ চেনা, `Edge AI / TinyML`, `Wake-Word & Anomaly Detection`, `ESP-CAM & Sensor Fusion`, `Custom Dataset & Edge Impulse`, `Real-Time Vision, YOLO & Pose Estimation`, `Stereo Depth, Thermal Vision, Optical Flow & Edge AI Safety`, `Image Segmentation, OCR, ONNX & Edge NPU Acceleration`, এবং `Visual SLAM, Federated Learning & Field-Ready Solar ESP-AI Deployment` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [Real-Time Vision, YOLO, Pose Estimation ও Edge Deployment Optimization](07-realtime-vision-and-edge-deployment/lesson-07-yolo-pose-estimation-and-realtime-edge-vision-pipelines.md) | [অডিও স্ক্রিপ্ট](07-realtime-vision-and-edge-deployment/lesson-07-audio-script.txt)
 - **Lesson 08:** [Stereo Depth, Thermal Vision, Optical Flow ও Edge AI Safety](08-depth-thermal-and-optical-flow/lesson-08-stereo-depth-thermal-vision-optical-flow-and-edge-safety.md) | [অডিও স্ক্রিপ্ট](08-depth-thermal-and-optical-flow/lesson-08-audio-script.txt)
 - **Lesson 09:** [Image Segmentation, OCR, ONNX ও Edge NPU Acceleration](09-ocr-segmentation-and-npu-acceleration/lesson-09-image-segmentation-ocr-onnx-and-edge-npu-acceleration.md) | [অডিও স্ক্রিপ্ট](09-ocr-segmentation-and-npu-acceleration/lesson-09-audio-script.txt)
+- **Lesson 10:** [Visual SLAM, Federated Learning ও Field-Ready Solar ESP-AI Deployment — মাঠে-ঘাটে ২৪/৭ নির্ভরযোগ্য Edge AI সিস্টেম চালানোর বিজ্ঞান](10-field-deployment-vslam-and-federated-edge/lesson-10-visual-slam-federated-learning-and-field-ready-esp-edge-ai.md) | [অডিও স্ক্রিপ্ট](10-field-deployment-vslam-and-federated-edge/lesson-10-audio-script.txt)
